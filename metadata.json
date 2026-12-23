@@ -1,0 +1,6 @@
+{
+  "name": "AkvizíciaLex — Zmluva o obchodnej spolupráci",
+  "description": "Právny koncept, daňovo-právny posudok a interaktívny návrh zmluvy o obchodnej a akvizičnej spolupráci podľa Obchodného zákonníka s dvojitou notárskou úschovou.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
